@@ -1,8 +1,17 @@
+import { useEffect } from 'react';
 import {
   createFrontendModule,
   PageBlueprint,
+  useAppNavigate,
 } from '@backstage/frontend-plugin-api';
-import { Navigate } from 'react-router-dom';
+
+function DemoLandingRedirect() {
+  const navigate = useAppNavigate();
+  useEffect(() => {
+    navigate('/template-pulse', { replace: true });
+  }, [navigate]);
+  return null;
+}
 
 export const demoLanding = createFrontendModule({
   pluginId: 'app',
@@ -12,7 +21,7 @@ export const demoLanding = createFrontendModule({
       params: {
         path: '/',
         noHeader: true,
-        loader: async () => <Navigate to="/template-pulse" replace />,
+        loader: async () => <DemoLandingRedirect />,
       },
     }),
   ],

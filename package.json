@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "engines": {
-    "node": "22 || 24"
+    "node": "^24.15.0 || ^26.13.0"
   },
   "scripts": {
     "start": "yarn generate:catalog && backstage-cli repo start",
@@ -34,8 +34,8 @@
     "packages/*"
   ],
   "devDependencies": {
-    "@backstage/cli": "^0.36.7",
-    "@backstage/cli-defaults": "^0.1.7",
+    "@backstage/cli": "^0.36.8",
+    "@backstage/cli-defaults": "^0.1.8",
     "@jest/environment-jsdom-abstract": "~30.5.2",
     "@types/jest": "^30.0.0",
     "@types/jsdom": "^27.0.0",
@@ -44,7 +44,7 @@
     "jsdom": "^27.1.0",
     "node-gyp": "^11.5.0",
     "prettier": "^2.3.2",
-    "typescript": "~5.8.0",
+    "typescript": "~5.9.3",
     "yaml": "^2.9.1"
   },
   "resolutions": {

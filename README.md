@@ -23,7 +23,7 @@ Try the dashboard with sample data. No backend or sign-in needed.
 
 ## Run the showcase
 
-Use Node.js 22 or 24 and enable Corepack:
+Use Node.js 24.x (24.15+) or 26.x (26.13+). If Corepack is missing, install it with `npm install --global corepack@0.36.0`.
 
 ```sh
 corepack enable
