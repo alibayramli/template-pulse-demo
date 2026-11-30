@@ -1,8 +1,7 @@
 import { useEffect, useState, type ReactNode } from 'react';
 import {
   ApiBlueprint,
-  appThemeApiRef,
-  configApiRef,
+  coreApis,
   coreExtensionData,
   createExtension,
   createExtensionInput,
@@ -31,7 +30,7 @@ import { DEMO_HISTORY_DAYS, DEMO_RUN_COUNT } from './demoRuns.mjs';
 import './staticDemo.css';
 
 function useDemoTheme() {
-  const appThemeApi = useApi(appThemeApiRef);
+  const appThemeApi = useApi(coreApis.appTheme);
   const [themeId, setThemeId] = useState(appThemeApi.getActiveThemeId());
   const [prefersDark, setPrefersDark] = useState(
     () => window.matchMedia('(prefers-color-scheme: dark)').matches,
@@ -157,7 +156,7 @@ function BannerLink({
 const iconOnlyBannerQuery = '(max-width: 600px)';
 
 function WalkthroughLink() {
-  const baseUrl = useApi(configApiRef).getString('app.baseUrl');
+  const baseUrl = useApi(coreApis.config).getString('app.baseUrl');
   const [showTooltip, setShowTooltip] = useState(
     () => window.matchMedia(iconOnlyBannerQuery).matches,
   );
