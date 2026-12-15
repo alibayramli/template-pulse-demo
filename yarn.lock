@@ -5,12 +5,12 @@ __metadata:
   version: 8
   cacheKey: 10c0
 
-"@abayramli/backstage-plugin-scaffolder-backend-module-template-pulse@npm:^0.2.0":
-  version: 0.2.0
-  resolution: "@abayramli/backstage-plugin-scaffolder-backend-module-template-pulse@npm:0.2.0"
+"@abayramli/backstage-plugin-scaffolder-backend-module-template-pulse@npm:^0.3.0":
+  version: 0.3.0
+  resolution: "@abayramli/backstage-plugin-scaffolder-backend-module-template-pulse@npm:0.3.0"
   dependencies:
-    "@abayramli/backstage-plugin-template-pulse-common": "npm:^0.2.0"
-    "@abayramli/backstage-plugin-template-pulse-node": "npm:^0.2.0"
+    "@abayramli/backstage-plugin-template-pulse-common": "npm:^0.3.0"
+    "@abayramli/backstage-plugin-template-pulse-node": "npm:^0.3.0"
     "@backstage/backend-plugin-api": "npm:^1.12.0"
     "@backstage/errors": "npm:^1.4.0"
     "@backstage/plugin-permission-common": "npm:^0.9.13"
@@ -18,54 +18,54 @@ __metadata:
     express: "npm:^4.22.0"
     express-promise-router: "npm:^4.1.1"
     knex: "npm:^3.3.0"
-  checksum: 10c0/6a21d97afcb6c4e4f697300d2bbc5ca3a503ee5c2cdf7457f344d0ddc30b82ddf664ee86e3a4e8e3b98cfd4570ce78659fac6a2157de0600608e2835adf41fd4
+  checksum: 10c0/845f20cc0882060cb969adcf9a78f178dc1c3f4762d1191e1752f4a6a0c56a9275517fdb6cad1505f2c90c4b673ec01190a8b699d444add5f05ec15267890df9
   languageName: node
   linkType: hard
 
-"@abayramli/backstage-plugin-template-pulse-backend@npm:^0.2.0":
-  version: 0.2.0
-  resolution: "@abayramli/backstage-plugin-template-pulse-backend@npm:0.2.0"
+"@abayramli/backstage-plugin-template-pulse-backend@npm:^0.3.0":
+  version: 0.3.0
+  resolution: "@abayramli/backstage-plugin-template-pulse-backend@npm:0.3.0"
   dependencies:
-    "@abayramli/backstage-plugin-template-pulse-common": "npm:^0.2.0"
-    "@abayramli/backstage-plugin-template-pulse-node": "npm:^0.2.0"
+    "@abayramli/backstage-plugin-template-pulse-common": "npm:^0.3.0"
+    "@abayramli/backstage-plugin-template-pulse-node": "npm:^0.3.0"
     "@backstage/backend-plugin-api": "npm:^1.12.0"
     "@backstage/errors": "npm:^1.4.0"
     "@backstage/plugin-permission-common": "npm:^0.9.13"
     "@backstage/plugin-scaffolder-common": "npm:^2.4.0"
     express: "npm:^4.22.0"
     express-promise-router: "npm:^4.1.1"
-  checksum: 10c0/354031b91c0b6a7a1d18bcb2b3a20bb6b958b22ad27de8cd23230ac7be79432b976685fdd8d8397b99e6e2a737ee8bc79c2824c75f3ab87b5f91240e1d429a54
+  checksum: 10c0/0483dc1011232059793f9c3246293fc288d1f32ce8a3f5aa3e909c44fe24c067c1cfa41120432c872333df1045c90a5190b6dbedd00931fc57d880b87e25e10e
   languageName: node
   linkType: hard
 
-"@abayramli/backstage-plugin-template-pulse-common@npm:^0.2.0":
-  version: 0.2.0
-  resolution: "@abayramli/backstage-plugin-template-pulse-common@npm:0.2.0"
+"@abayramli/backstage-plugin-template-pulse-common@npm:^0.3.0":
+  version: 0.3.0
+  resolution: "@abayramli/backstage-plugin-template-pulse-common@npm:0.3.0"
   dependencies:
     "@backstage/plugin-permission-common": "npm:^0.9.13"
-  checksum: 10c0/ff46b34b690e927c1d1602bed63be16efcc469bcaedf3346a3bd53971bcecb43581fa1187b6cdc05adea7ce1e46507099eb165201817f016367b391a0377a6e7
+  checksum: 10c0/a90d9538f46cccc9b14d4e2983aa6e2b02b3af8c8f2545ae63bf26c68a4611c488aa852d5ecb6221cc7ddde01b1ade32e14d4f0f4b36d29a141ef5e8976167d8
   languageName: node
   linkType: hard
 
-"@abayramli/backstage-plugin-template-pulse-node@npm:^0.2.0":
-  version: 0.2.0
-  resolution: "@abayramli/backstage-plugin-template-pulse-node@npm:0.2.0"
+"@abayramli/backstage-plugin-template-pulse-node@npm:^0.3.0":
+  version: 0.3.0
+  resolution: "@abayramli/backstage-plugin-template-pulse-node@npm:0.3.0"
   dependencies:
-    "@abayramli/backstage-plugin-template-pulse-common": "npm:^0.2.0"
+    "@abayramli/backstage-plugin-template-pulse-common": "npm:^0.3.0"
     "@backstage/backend-plugin-api": "npm:^1.12.0"
     "@backstage/catalog-client": "npm:^1.16.4"
     "@backstage/catalog-model": "npm:^1.10.3"
     "@backstage/errors": "npm:^1.4.0"
     "@backstage/plugin-permission-common": "npm:^0.9.13"
-  checksum: 10c0/ad64fdddbe84bf06f25662c2ace8779e220978e463feed10bb1c85c3bda80033dd46ee4dd886bdcb6a8d4b5c3473b3797cbbfd14cc9e341b052e98a2a3aec1cb
+  checksum: 10c0/bfb2c9e76951e2e695a74cd65d6db7d648ad8218cd2a77cf911f7fd03ce647456bab7b2995637b4b5cb559c5d7e2ba4a61085b34d482ea6f4361269a5f5075c0
   languageName: node
   linkType: hard
 
-"@abayramli/backstage-plugin-template-pulse@npm:^0.2.0":
-  version: 0.2.0
-  resolution: "@abayramli/backstage-plugin-template-pulse@npm:0.2.0"
+"@abayramli/backstage-plugin-template-pulse@npm:^0.3.0":
+  version: 0.3.0
+  resolution: "@abayramli/backstage-plugin-template-pulse@npm:0.3.0"
   dependencies:
-    "@abayramli/backstage-plugin-template-pulse-common": "npm:^0.2.0"
+    "@abayramli/backstage-plugin-template-pulse-common": "npm:^0.3.0"
     "@backstage/catalog-client": "npm:^1.16.4"
     "@backstage/catalog-model": "npm:^1.10.3"
     "@backstage/errors": "npm:^1.4.0"
@@ -75,7 +75,7 @@ __metadata:
   peerDependencies:
     react: ^18.0.0
     react-dom: ^18.0.0
-  checksum: 10c0/d8983e1ff8efd39630be7555c36dfbf139dfb52592fb77ad81b5a4ef5601bfbb47a8d5525f5fc9e879f158a55dc6f706b1f3379bccafbab0a987bb1a5697cc35
+  checksum: 10c0/8bf263fa522740852317014b837214c65a59c8cfbfd652ad7d3914b2428845f27394e7a879f83dadf626b22ea09d5295e462e2fbe23912101e4b4e43132b337b
   languageName: node
   linkType: hard
 
@@ -8974,9 +8974,9 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "app@workspace:packages/app"
   dependencies:
-    "@abayramli/backstage-plugin-template-pulse": "npm:^0.2.0"
-    "@abayramli/backstage-plugin-template-pulse-common": "npm:^0.2.0"
-    "@abayramli/backstage-plugin-template-pulse-node": "npm:^0.2.0"
+    "@abayramli/backstage-plugin-template-pulse": "npm:^0.3.0"
+    "@abayramli/backstage-plugin-template-pulse-common": "npm:^0.3.0"
+    "@abayramli/backstage-plugin-template-pulse-node": "npm:^0.3.0"
     "@backstage/cli": "npm:^0.36.8"
     "@backstage/frontend-defaults": "npm:^0.5.8"
     "@backstage/frontend-plugin-api": "npm:^1.0.0"
@@ -9473,9 +9473,9 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "backend@workspace:packages/backend"
   dependencies:
-    "@abayramli/backstage-plugin-scaffolder-backend-module-template-pulse": "npm:^0.2.0"
-    "@abayramli/backstage-plugin-template-pulse-backend": "npm:^0.2.0"
-    "@abayramli/backstage-plugin-template-pulse-common": "npm:^0.2.0"
+    "@abayramli/backstage-plugin-scaffolder-backend-module-template-pulse": "npm:^0.3.0"
+    "@abayramli/backstage-plugin-template-pulse-backend": "npm:^0.3.0"
+    "@abayramli/backstage-plugin-template-pulse-common": "npm:^0.3.0"
     "@backstage/backend-defaults": "npm:^0.19.1"
     "@backstage/backend-plugin-api": "npm:^1.12.0"
     "@backstage/cli": "npm:^0.36.8"
