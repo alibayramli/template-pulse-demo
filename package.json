@@ -17,7 +17,7 @@
     "test": "backstage-cli repo test --watch=false --maxWorkers=2",
     "lint": "backstage-cli repo lint",
     "prettier:check": "prettier --check .",
-    "start:user": "yarn start --config app-config.yaml --config app-config.user.yaml",
+    "start:user": "yarn start --config ../../app-config.yaml --config ../../app-config.user.yaml",
     "generate:catalog": "node scripts/generate-static-catalog.mjs",
     "seed:analytics": "yarn generate:catalog && node scripts/seed-analytics.mjs"
   },

@@ -32,6 +32,11 @@
   line-height: 1.5;
 }
 
+/* Keep paged tables below the sticky banner on desktop and mobile. */
+.static-demo .template-pulse-analytics-table-surface {
+  scroll-margin-top: 64px;
+}
+
 .static-demo-banner-actions {
   display: flex;
   align-items: center;
